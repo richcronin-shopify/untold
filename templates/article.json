@@ -15,11 +15,34 @@
     },
     "faqs": {
       "type": "article-faqs",
-      "settings": {}
+      "settings": {
+        "heading": "Frequently asked questions",
+        "font_size": "4",
+        "open_first": false,
+        "output_schema": true,
+        "padding-top": 40,
+        "padding-bottom": 40,
+        "padding-top-m": 30,
+        "padding-bottom-m": 30
+      }
     },
     "products": {
       "type": "article-products",
-      "settings": {}
+      "settings": {
+        "title": "Featured",
+        "collection": "",
+        "product_limit": 20,
+        "show_view_all": true,
+        "show_sold_out": false,
+        "enable_carousel": true,
+        "products_desktop": 5,
+        "products_tablet": "3",
+        "products_mobile": "2",
+        "padding-top": 40,
+        "padding-bottom": 40,
+        "padding-top-m": 30,
+        "padding-bottom-m": 30
+      }
     }
   },
   "order": [
